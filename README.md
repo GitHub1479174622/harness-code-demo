@@ -73,3 +73,21 @@ AI可以生成：
 - 结果可追溯。
 
 商业价值： 可以将Data Agent作为现有营销平台的增值模块，也可以面向银行、政府和大型企业单独销售。
+
+---
+
+## Harness Engineering 工程入口
+
+本仓库采用需求驱动、上下文可追溯、执行可审计、结果可验证的 AI 软件工程工作方式。
+
+- 仓库级 Agent 规则：[AGENTS.md](AGENTS.md)
+- Harness 文档索引：[docs/harness/README.md](docs/harness/README.md)
+- 产品需求模板：[PRD_TEMPLATE.md](docs/harness/product/PRD_TEMPLATE.md)
+- 任务契约模板：[TASK_SPEC_TEMPLATE.md](docs/harness/tasks/TASK_SPEC_TEMPLATE.md)
+- 架构现状与待决事项：[SYSTEM_OVERVIEW.md](docs/harness/architecture/SYSTEM_OVERVIEW.md)
+- 安全与数据治理：[SECURITY_POLICY.md](docs/harness/security/SECURITY_POLICY.md)
+- Text-to-SQL 安全：[SQL_SAFETY_POLICY.md](docs/harness/security/SQL_SAFETY_POLICY.md)
+- 验证策略：[VERIFICATION_STRATEGY.md](docs/harness/quality/VERIFICATION_STRATEGY.md)
+- Agent 执行手册：[AGENT_RUNBOOK.md](docs/harness/operations/AGENT_RUNBOOK.md)
+
+当前技术栈仍以架构 ADR 确认为准；候选技术不会因出现在产品构想中而自动成为已批准依赖。
